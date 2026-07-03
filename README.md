@@ -3,7 +3,7 @@
 **DrishtiTable** is a Table Structure Recognition (TSR) benchmark focused on complex, real-world Indian document tables — spanning government forms, financial reports, and academic documents.
 
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/Nalandadata/DrishtiTable)
-[![Leaderboard](https://img.shields.io/badge/Leaderboard-HuggingFace%20Space-blue)](https://huggingface.co/spaces/Nalandadata/DrishtiTable-Leaderboard)
+[![Leaderboard](https://img.shields.io/badge/Leaderboard-nalandadata.ai-blue)](https://nalandadata.ai/benchmarks/drishtitable)
 [![Blog](https://img.shields.io/badge/Blog-nalandadata.ai-black)](https://nalandadata.ai/blog/drishtitable-8b-beats-all-frontier-models)
 [![Website](https://img.shields.io/badge/Website-nalandadata.ai-orange)](https://nalandadata.ai/benchmarks/drishtitable)
 
